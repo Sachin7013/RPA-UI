@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RPA-template.bundle.scp.css",
+      "PackagePath": "staticwebassets\\RPA-template.89l6wfvit9.bundle.scp.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RPA-template.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RPA-template.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.RPA-template.props",
+      "PackagePath": "build\\RPA-template.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.RPA-template.props",
+      "PackagePath": "buildMultiTargeting\\RPA-template.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.RPA-template.props",
+      "PackagePath": "buildTransitive\\RPA-template.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

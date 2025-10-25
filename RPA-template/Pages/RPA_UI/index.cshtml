@@ -1,0 +1,2386 @@
+@page
+@model RPA_template.Pages.RPA_UI.indexModel
+@{
+}
+
+
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-navigation-type="default" data-navbar-horizontal-shape="default">
+
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ===============================================-->
+    <!--    Document Title and Favicon-->
+    <!-- ===============================================-->
+    <title>AlgoOrange RPA AI</title>
+    <link rel="icon" type="image/png" href="/Logo/icon.png">
+
+
+    <!-- ===============================================-->
+    <!--    Favicons-->
+    <!-- ===============================================-->
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicons/favicon-16x16.png">
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicons/favicon.ico">
+    <link rel="manifest" href="../assets/img/favicons/manifest.json">
+    <meta name="msapplication-TileImage" content="../assets/img/favicons/mstile-150x150.png">
+    <meta name="theme-color" content="#ffffff">
+    <script src="../vendors/simplebar/simplebar.min.js"></script>
+    <script src="../assets/js/config.js"></script>
+
+
+    <!-- ===============================================-->
+    <!--    Stylesheets-->
+    <!-- ===============================================-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <link href="../vendors/simplebar/simplebar.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link href="../assets/css/theme-rtl.min.css" type="text/css" rel="stylesheet" id="style-rtl">
+    <link href="../assets/css/theme.min.css" type="text/css" rel="stylesheet" id="style-default">
+    <link href="../assets/css/user-rtl.min.css" type="text/css" rel="stylesheet" id="user-style-rtl">
+    <link href="../assets/css/user.min.css" type="text/css" rel="stylesheet" id="user-style-default">
+    <script>
+      var phoenixIsRTL = window.config.config.phoenixIsRTL;
+      if (phoenixIsRTL) {
+        var linkDefault = document.getElementById('style-default');
+        var userLinkDefault = document.getElementById('user-style-default');
+        linkDefault.setAttribute('disabled', true);
+        userLinkDefault.setAttribute('disabled', true);
+        document.querySelector('html').setAttribute('dir', 'rtl');
+      } else {
+        var linkRTL = document.getElementById('style-rtl');
+        var userLinkRTL = document.getElementById('user-style-rtl');
+        linkRTL.setAttribute('disabled', true);
+        userLinkRTL.setAttribute('disabled', true);
+      }
+    </script>
+  </head>
+
+
+  <body>
+
+    <!-- ===============================================-->
+    <!--    Main Content-->
+    <!-- ===============================================-->
+    <main class="main" id="top">
+      <nav class="navbar navbar-vertical navbar-expand-lg">
+        <div class="collapse navbar-collapse" id="navbarVerticalCollapse">
+          <!-- scrollbar removed-->
+          <div class="navbar-vertical-content">
+            <ul class="navbar-nav flex-column" id="navbarVerticalNav">
+              <li class="nav-item">
+                <!-- parent pages-->
+                <div class="nav-item-wrapper"><a class="nav-link dropdown-indicator label-1" href="#nv-dashboard" role="button" data-bs-toggle="collapse" aria-expanded="true" aria-controls="nv-dashboard">
+                    <div class="d-flex align-items-center">
+                      <div class="dropdown-indicator-icon-wrapper"><span class="fas fa-caret-right dropdown-indicator-icon"></span></div><span class="nav-link-icon"><span data-feather="monitor"></span></span><span class="nav-link-text">Dashboard</span>
+                    </div>
+                  </a>
+                  <div class="parent-wrapper label-1">
+                    <ul class="nav collapse parent show" data-bs-parent="#navbarVerticalCollapse" id="nv-dashboard">
+                      <li class="collapsed-nav-item-title d-none">Dashboard
+                      </li>
+                      <li class="nav-item"><a class="nav-link active" href="../dashboard/construction-overview.html">
+                          <div class="d-flex align-items-center"><span class="nav-link-text">Site Overview</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item"><a class="nav-link" href="../dashboard/live-monitoring.html">
+                          <div class="d-flex align-items-center"><span class="nav-link-text">Live Monitoring</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item"><a class="nav-link" href="../dashboard/safety-analytics.html">
+                          <div class="d-flex align-items-center"><span class="nav-link-text">Safety Analytics</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item"><a class="nav-link" href="../dashboard/worker-tracking.html">
+                          <div class="d-flex align-items-center"><span class="nav-link-text">Worker Tracking</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item"><a class="nav-link" href="../dashboard/equipment-monitoring.html">
+                          <div class="d-flex align-items-center"><span class="nav-link-text">Equipment Monitor</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="nav-item"><a class="nav-link" href="../dashboard/incident-reports.html">
+                          <div class="d-flex align-items-center"><span class="nav-link-text">Incident Reports</span><span class="badge ms-2 badge badge-phoenix badge-phoenix-danger">alert</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              
+              <!-- AWS Evidence Gallery -->
+              <li class="nav-item">
+                <div class="nav-item-wrapper">
+                  <a class="nav-link" href="#" onclick="openEvidenceGallery()" role="button">
+                    <div class="d-flex align-items-center">
+                      <span class="nav-link-icon"><span class="fas fa-images"></span></span>
+                      <span class="nav-link-text">Evidence Gallery</span>
+                      <span id="galleryBadge" class="badge ms-2 badge badge-phoenix badge-phoenix-info d-none">0</span>
+                    </div>
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="navbar-vertical-footer">
+          <button class="btn navbar-vertical-toggle border-0 fw-semibold w-100 white-space-nowrap d-flex align-items-center"><span class="uil uil-left-arrow-to-left fs-8"></span><span class="uil uil-arrow-from-right fs-8"></span><span class="navbar-vertical-footer-text ms-2">Collapsed View</span></button>
+        </div>
+      </nav>
+      <nav class="navbar navbar-top fixed-top navbar-expand" id="navbarDefault">
+        <div class="collapse navbar-collapse justify-content-between">
+          <div class="navbar-logo">
+
+            <button class="btn navbar-toggler navbar-toggler-humburger-icon hover-bg-transparent" type="button" data-bs-toggle="collapse" data-bs-target="#navbarVerticalCollapse" aria-controls="navbarVerticalCollapse" aria-expanded="false" aria-label="Toggle Navigation"><span class="navbar-toggle-icon"><span class="toggle-line"></span></span></button>
+            <a class="navbar-brand me-1 me-sm-3" href="../index.html">
+              <div class="d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                  <img src="/Logo/icon.png" alt="AlgoOrange Vision AI" width="40" height="40" style="border-radius: 8px; object-fit: cover;" onerror="console.error('Logo failed to load:', this.src); this.style.display='none';" />
+                  <h5 class="logo-text ms-2 d-none d-sm-block">AlgoOrange Vision AI</h5>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="search-box navbar-top-search-box d-none d-lg-block" data-list='{"valueNames":["title"]}' style="width:25rem;">
+            <form class="position-relative" data-bs-toggle="search" data-bs-display="static">
+              <input class="form-control search-input fuzzy-search rounded-pill form-control-sm" type="search" placeholder="Search..." aria-label="Search" />
+              <span class="fas fa-search search-box-icon"></span>
+
+            </form>
+            <div class="btn-close position-absolute end-0 top-50 translate-middle cursor-pointer shadow-none" data-bs-dismiss="search">
+              <button class="btn btn-link p-0" aria-label="Close"></button>
+            </div>
+          </div>
+          <ul class="navbar-nav navbar-nav-icons flex-row">
+            <li class="nav-item">
+              <div class="theme-control-toggle fa-icon-wait px-2">
+                <input class="form-check-input ms-0 theme-control-toggle-input" type="checkbox" data-theme-control="phoenixTheme" value="dark" id="themeControlToggle" />
+                <label class="mb-0 theme-control-toggle-label theme-control-toggle-light" for="themeControlToggle" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-title="Switch theme" style="height:32px;width:32px;"><span class="icon" data-feather="moon"></span></label>
+                <label class="mb-0 theme-control-toggle-label theme-control-toggle-dark" for="themeControlToggle" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-title="Switch theme" style="height:32px;width:32px;"><span class="icon" data-feather="sun"></span></label>
+              </div>
+            </li>
+            <li class="nav-item d-lg-none"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#searchBoxModal"><span data-feather="search" style="height:19px;width:19px;margin-bottom: 2px;"></span></a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#" style="min-width: 2.25rem" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-bs-auto-close="outside"><span class="d-block" style="height:20px;width:20px;"><span data-feather="bell" style="height:20px;width:20px;"></span></span></a>
+
+              <div class="dropdown-menu dropdown-menu-end notification-dropdown-menu py-0 shadow border navbar-dropdown-caret" id="navbarDropdownNotfication" aria-labelledby="navbarDropdownNotfication">
+                <div class="card position-relative border-0">
+                  <div class="card-header p-2">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="text-body-emphasis mb-0">Notifications</h5>
+                      <button class="btn btn-link p-0 fs-9 fw-normal" type="button">Mark all as read</button>
+                    </div>
+                  </div>
+                  <div class="card-body p-0">
+                    <div class="scrollbar-overlay" style="height: 27rem;">
+                      <div class="px-2 px-sm-3 py-3 notification-card position-relative read border-bottom">
+                        <div class="d-flex align-items-center justify-content-between position-relative">
+                          <div class="d-flex">
+                            <div class="avatar avatar-m status-online me-3"><img class="rounded-circle" src="../assets/img/team/40x40/30.webp" alt="" />
+                            </div>
+                            <div class="flex-1 me-sm-3">
+                              <h4 class="fs-9 text-body-emphasis">Jessie Samson</h4>
+                              <p class="fs-9 text-body-highlight mb-2 mb-sm-3 fw-normal"><span class='me-1 fs-10'>💬</span>Mentioned you in a comment.<span class="ms-2 text-body-quaternary text-opacity-75 fw-bold fs-10">10m</span></p>
+                              <p class="text-body-secondary fs-9 mb-0"><span class="me-1 fas fa-clock"></span><span class="fw-bold">10:41 AM </span>August 7,2021</p>
+                            </div>
+                          </div>
+                          <div class="dropdown notification-dropdown">
+                            <button class="btn fs-10 btn-sm dropdown-toggle dropdown-caret-none transition-none" type="button" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent"><span class="fas fa-ellipsis-h fs-10 text-body"></span></button>
+                            <div class="dropdown-menu py-2"><a class="dropdown-item" href="#!">Mark as unread</a></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="px-2 px-sm-3 py-3 notification-card position-relative unread border-bottom">
+                        <div class="d-flex align-items-center justify-content-between position-relative">
+                          <div class="d-flex">
+                            <div class="avatar avatar-m status-online me-3">
+                              <div class="avatar-name rounded-circle"><span>J</span></div>
+                            </div>
+                            <div class="flex-1 me-sm-3">
+                              <h4 class="fs-9 text-body-emphasis">Jane Foster</h4>
+                              <p class="fs-9 text-body-highlight mb-2 mb-sm-3 fw-normal"><span class='me-1 fs-10'>📅</span>Created an event.<span class="ms-2 text-body-quaternary text-opacity-75 fw-bold fs-10">20m</span></p>
+                              <p class="text-body-secondary fs-9 mb-0"><span class="me-1 fas fa-clock"></span><span class="fw-bold">10:20 AM </span>August 7,2021</p>
+                            </div>
+                          </div>
+                          <div class="dropdown notification-dropdown">
+                            <button class="btn fs-10 btn-sm dropdown-toggle dropdown-caret-none transition-none" type="button" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent"><span class="fas fa-ellipsis-h fs-10 text-body"></span></button>
+                            <div class="dropdown-menu py-2"><a class="dropdown-item" href="#!">Mark as unread</a></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="px-2 px-sm-3 py-3 notification-card position-relative unread border-bottom">
+                        <div class="d-flex align-items-center justify-content-between position-relative">
+                          <div class="d-flex">
+                            <div class="avatar avatar-m status-online me-3"><img class="rounded-circle avatar-placeholder" src="../assets/img/team/40x40/avatar.webp" alt="" />
+                            </div>
+                            <div class="flex-1 me-sm-3">
+                              <h4 class="fs-9 text-body-emphasis">Jessie Samson</h4>
+                              <p class="fs-9 text-body-highlight mb-2 mb-sm-3 fw-normal"><span class='me-1 fs-10'>👍</span>Liked your comment.<span class="ms-2 text-body-quaternary text-opacity-75 fw-bold fs-10">1h</span></p>
+                              <p class="text-body-secondary fs-9 mb-0"><span class="me-1 fas fa-clock"></span><span class="fw-bold">9:30 AM </span>August 7,2021</p>
+                            </div>
+                          </div>
+                          <div class="dropdown notification-dropdown">
+                            <button class="btn fs-10 btn-sm dropdown-toggle dropdown-caret-none transition-none" type="button" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent"><span class="fas fa-ellipsis-h fs-10 text-body"></span></button>
+                            <div class="dropdown-menu py-2"><a class="dropdown-item" href="#!">Mark as unread</a></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="px-2 px-sm-3 py-3 notification-card position-relative unread border-bottom">
+                        <div class="d-flex align-items-center justify-content-between position-relative">
+                          <div class="d-flex">
+                            <div class="avatar avatar-m status-online me-3"><img class="rounded-circle" src="../assets/img/team/40x40/57.webp" alt="" />
+                            </div>
+                            <div class="flex-1 me-sm-3">
+                              <h4 class="fs-9 text-body-emphasis">Kiera Anderson</h4>
+                              <p class="fs-9 text-body-highlight mb-2 mb-sm-3 fw-normal"><span class='me-1 fs-10'>💬</span>Mentioned you in a comment.<span class="ms-2 text-body-quaternary text-opacity-75 fw-bold fs-10"></span></p>
+                              <p class="text-body-secondary fs-9 mb-0"><span class="me-1 fas fa-clock"></span><span class="fw-bold">9:11 AM </span>August 7,2021</p>
+                            </div>
+                          </div>
+                          <div class="dropdown notification-dropdown">
+                            <button class="btn fs-10 btn-sm dropdown-toggle dropdown-caret-none transition-none" type="button" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent"><span class="fas fa-ellipsis-h fs-10 text-body"></span></button>
+                            <div class="dropdown-menu py-2"><a class="dropdown-item" href="#!">Mark as unread</a></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="px-2 px-sm-3 py-3 notification-card position-relative unread border-bottom">
+                        <div class="d-flex align-items-center justify-content-between position-relative">
+                          <div class="d-flex">
+                            <div class="avatar avatar-m status-online me-3"><img class="rounded-circle" src="../assets/img/team/40x40/59.webp" alt="" />
+                            </div>
+                            <div class="flex-1 me-sm-3">
+                              <h4 class="fs-9 text-body-emphasis">Herman Carter</h4>
+                              <p class="fs-9 text-body-highlight mb-2 mb-sm-3 fw-normal"><span class='me-1 fs-10'>👤</span>Tagged you in a comment.<span class="ms-2 text-body-quaternary text-opacity-75 fw-bold fs-10"></span></p>
+                              <p class="text-body-secondary fs-9 mb-0"><span class="me-1 fas fa-clock"></span><span class="fw-bold">10:58 PM </span>August 7,2021</p>
+                            </div>
+                          </div>
+                          <div class="dropdown notification-dropdown">
+                            <button class="btn fs-10 btn-sm dropdown-toggle dropdown-caret-none transition-none" type="button" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent"><span class="fas fa-ellipsis-h fs-10 text-body"></span></button>
+                            <div class="dropdown-menu py-2"><a class="dropdown-item" href="#!">Mark as unread</a></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="px-2 px-sm-3 py-3 notification-card position-relative read ">
+                        <div class="d-flex align-items-center justify-content-between position-relative">
+                          <div class="d-flex">
+                            <div class="avatar avatar-m status-online me-3"><img class="rounded-circle" src="../assets/img/team/40x40/58.webp" alt="" />
+                            </div>
+                            <div class="flex-1 me-sm-3">
+                              <h4 class="fs-9 text-body-emphasis">Benjamin Button</h4>
+                              <p class="fs-9 text-body-highlight mb-2 mb-sm-3 fw-normal"><span class='me-1 fs-10'>👍</span>Liked your comment.<span class="ms-2 text-body-quaternary text-opacity-75 fw-bold fs-10"></span></p>
+                              <p class="text-body-secondary fs-9 mb-0"><span class="me-1 fas fa-clock"></span><span class="fw-bold">10:18 AM </span>August 7,2021</p>
+                            </div>
+                          </div>
+                          <div class="dropdown notification-dropdown">
+                            <button class="btn fs-10 btn-sm dropdown-toggle dropdown-caret-none transition-none" type="button" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent"><span class="fas fa-ellipsis-h fs-10 text-body"></span></button>
+                            <div class="dropdown-menu py-2"><a class="dropdown-item" href="#!">Mark as unread</a></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+      
+      <!-- ===============================================-->
+      <!--    Main Content - Cloud Services Dashboard-->
+      <!-- ===============================================-->
+      <div class="content">
+        <div class="pb-5">
+          <div class="row g-4">
+            <div class="col-12 col-xxl-6">
+              <div class="mb-8">
+                <h2 class="mb-2">Cloud Services Dashboard</h2>
+                <h5 class="text-body-tertiary fw-semibold">Connect and manage your cloud infrastructure</h5>
+              </div>
+              <div class="row align-items-center g-4">
+                <div class="col-12 col-md-auto">
+                  <div class="d-flex align-items-center">
+                    <span class="fa-stack" style="min-height: 46px;min-width: 46px;">
+                      <span class="fa-solid fa-square fa-stack-2x dark__text-opacity-20 text-success-light" data-fa-transform="down-4 rotate--10 left-4"></span>
+                      <span class="fa-solid fa-circle fa-stack-2x stack-circle text-stats-circle-success" data-fa-transform="up-4 right-3 grow-2"></span>
+                      <span class="fa-stack-1x fa-solid fa-plus text-success " data-fa-transform="shrink-2 up-8 right-6"></span>
+                    </span>
+                    <div class="ms-3">
+                      <h4 class="mb-0">12 Services</h4>
+                      <p class="text-body-secondary fs-9 mb-0">Connected</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-auto">
+                  <div class="d-flex align-items-center">
+                    <span class="fa-stack" style="min-height: 46px;min-width: 46px;">
+                      <span class="fa-solid fa-square fa-stack-2x dark__text-opacity-20 text-warning-light" data-fa-transform="down-4 rotate--10 left-4"></span>
+                      <span class="fa-solid fa-circle fa-stack-2x stack-circle text-stats-circle-warning" data-fa-transform="up-4 right-3 grow-2"></span>
+                      <span class="fa-stack-1x fa-solid fa-pause text-warning " data-fa-transform="shrink-2 up-8 right-6"></span>
+                    </span>
+                    <div class="ms-3">
+                      <h4 class="mb-0">3 Services</h4>
+                      <p class="text-body-secondary fs-9 mb-0">Pending</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-auto">
+                  <div class="d-flex align-items-center">
+                    <span class="fa-stack" style="min-height: 46px;min-width: 46px;">
+                      <span class="fa-solid fa-square fa-stack-2x dark__text-opacity-20 text-danger-light" data-fa-transform="down-4 rotate--10 left-4"></span>
+                      <span class="fa-solid fa-circle fa-stack-2x stack-circle text-stats-circle-danger" data-fa-transform="up-4 right-3 grow-2"></span>
+                      <span class="fa-stack-1x fa-solid fa-xmark text-danger " data-fa-transform="shrink-2 up-8 right-6"></span>
+                    </span>
+                    <div class="ms-3">
+                      <h4 class="mb-0">2 Services</h4>
+                      <p class="text-body-secondary fs-9 mb-0">Disconnected</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Cloud Services Grid -->
+          <div class="row g-3 mb-6 mt-6">
+            <!-- AWS Card -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="card h-100 position-relative">
+                <div class="card-body">
+                  <div class="d-flex align-items-center mb-3">
+                    <div class="flex-shrink-0">
+                      <div class="bg-warning-subtle rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                        <span class="fab fa-aws text-warning fs-4"></span>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h5 class="mb-1">Amazon Web Services</h5>
+                      <p class="text-body-tertiary mb-0 fs-9">Cloud Computing Platform</p>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-sm btn-phoenix-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="fas fa-ellipsis"></span>
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#" onclick="openAWSPanel()">Add AWS</a></li>
+                        <li><a class="dropdown-item" href="#">View Details</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row g-0">
+                    <div class="col-6">
+                      <h6 class="mb-1">Status</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">
+                        <span class="badge badge-phoenix badge-phoenix-warning">Pending</span>
+                      </p>
+                    </div>
+                    <div class="col-6">
+                      <h6 class="mb-1">Resources</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">0 Connected</p>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <button class="btn btn-outline-primary btn-sm w-100" onclick="openAWSPanel()">
+                      <span class="fas fa-plus me-1"></span>Connect AWS
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Microsoft Azure Card -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="card h-100 position-relative">
+                <div class="card-body">
+                  <div class="d-flex align-items-center mb-3">
+                    <div class="flex-shrink-0">
+                      <div class="bg-info-subtle rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                        <span class="fab fa-microsoft text-info fs-4"></span>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h5 class="mb-1">Microsoft Azure</h5>
+                      <p class="text-body-tertiary mb-0 fs-9">Cloud Computing Services</p>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-sm btn-phoenix-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="fas fa-ellipsis"></span>
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Add Azure</a></li>
+                        <li><a class="dropdown-item" href="#">View Details</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row g-0">
+                    <div class="col-6">
+                      <h6 class="mb-1">Status</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">
+                        <span class="badge badge-phoenix badge-phoenix-success">Connected</span>
+                      </p>
+                    </div>
+                    <div class="col-6">
+                      <h6 class="mb-1">Resources</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">24 Connected</p>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <button class="btn btn-success btn-sm w-100" disabled>
+                      <span class="fas fa-check me-1"></span>Connected
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Google Cloud Platform Card -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="card h-100 position-relative">
+                <div class="card-body">
+                  <div class="d-flex align-items-center mb-3">
+                    <div class="flex-shrink-0">
+                      <div class="bg-danger-subtle rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                        <span class="fab fa-google text-danger fs-4"></span>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h5 class="mb-1">Google Cloud Platform</h5>
+                      <p class="text-body-tertiary mb-0 fs-9">Cloud Computing Services</p>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-sm btn-phoenix-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="fas fa-ellipsis"></span>
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Add GCP</a></li>
+                        <li><a class="dropdown-item" href="#">View Details</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row g-0">
+                    <div class="col-6">
+                      <h6 class="mb-1">Status</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">
+                        <span class="badge badge-phoenix badge-phoenix-success">Connected</span>
+                      </p>
+                    </div>
+                    <div class="col-6">
+                      <h6 class="mb-1">Resources</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">18 Connected</p>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <button class="btn btn-success btn-sm w-100" disabled>
+                      <span class="fas fa-check me-1"></span>Connected
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- IBM Cloud Card -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="card h-100 position-relative">
+                <div class="card-body">
+                  <div class="d-flex align-items-center mb-3">
+                    <div class="flex-shrink-0">
+                      <div class="bg-primary-subtle rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                        <span class="fas fa-cloud text-primary fs-4"></span>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h5 class="mb-1">IBM Cloud</h5>
+                      <p class="text-body-tertiary mb-0 fs-9">Enterprise Cloud Platform</p>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-sm btn-phoenix-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="fas fa-ellipsis"></span>
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Add IBM Cloud</a></li>
+                        <li><a class="dropdown-item" href="#">View Details</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row g-0">
+                    <div class="col-6">
+                      <h6 class="mb-1">Status</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">
+                        <span class="badge badge-phoenix badge-phoenix-danger">Disconnected</span>
+                      </p>
+                    </div>
+                    <div class="col-6">
+                      <h6 class="mb-1">Resources</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">0 Connected</p>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <button class="btn btn-outline-primary btn-sm w-100">
+                      <span class="fas fa-plus me-1"></span>Connect IBM Cloud
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Oracle Cloud Card -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="card h-100 position-relative">
+                <div class="card-body">
+                  <div class="d-flex align-items-center mb-3">
+                    <div class="flex-shrink-0">
+                      <div class="bg-secondary-subtle rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                        <span class="fas fa-database text-secondary fs-4"></span>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h5 class="mb-1">Oracle Cloud</h5>
+                      <p class="text-body-tertiary mb-0 fs-9">Enterprise Cloud Infrastructure</p>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-sm btn-phoenix-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="fas fa-ellipsis"></span>
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Add Oracle Cloud</a></li>
+                        <li><a class="dropdown-item" href="#">View Details</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row g-0">
+                    <div class="col-6">
+                      <h6 class="mb-1">Status</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">
+                        <span class="badge badge-phoenix badge-phoenix-warning">Pending</span>
+                      </p>
+                    </div>
+                    <div class="col-6">
+                      <h6 class="mb-1">Resources</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">0 Connected</p>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <button class="btn btn-outline-primary btn-sm w-100">
+                      <span class="fas fa-plus me-1"></span>Connect Oracle Cloud
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- DigitalOcean Card -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="card h-100 position-relative">
+                <div class="card-body">
+                  <div class="d-flex align-items-center mb-3">
+                    <div class="flex-shrink-0">
+                      <div class="bg-info-subtle rounded-3 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                        <span class="fab fa-digital-ocean text-info fs-4"></span>
+                      </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h5 class="mb-1">DigitalOcean</h5>
+                      <p class="text-body-tertiary mb-0 fs-9">Developer Cloud Platform</p>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-sm btn-phoenix-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="fas fa-ellipsis"></span>
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Add DigitalOcean</a></li>
+                        <li><a class="dropdown-item" href="#">View Details</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row g-0">
+                    <div class="col-6">
+                      <h6 class="mb-1">Status</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">
+                        <span class="badge badge-phoenix badge-phoenix-success">Connected</span>
+                      </p>
+                    </div>
+                    <div class="col-6">
+                      <h6 class="mb-1">Resources</h6>
+                      <p class="fs-9 text-body-tertiary mb-0">8 Connected</p>
+                    </div>
+                  </div>
+                  <div class="mt-3">
+                    <button class="btn btn-success btn-sm w-100" disabled>
+                      <span class="fas fa-check me-1"></span>Connected
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AWS Connection Side Panel -->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="awsConnectionPanel" aria-labelledby="awsConnectionPanelLabel">
+        <div class="offcanvas-header border-bottom">
+          <h5 class="offcanvas-title" id="awsConnectionPanelLabel">
+            <span class="fab fa-aws text-warning me-2"></span>Amazon Web Services
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="text-center mb-4">
+            <div class="bg-warning-subtle rounded-3 d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+              <span class="fab fa-aws text-warning" style="font-size: 2.5rem;"></span>
+            </div>
+            <h4>Connect to AWS</h4>
+            <p class="text-body-tertiary">Integrate your Amazon Web Services account to manage and monitor your cloud resources.</p>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="mb-3">Benefits of connecting AWS:</h6>
+            <ul class="list-unstyled">
+              <li class="d-flex align-items-center mb-2">
+                <span class="fas fa-check-circle text-success me-2"></span>
+                <span class="fs-9">Monitor EC2 instances and services</span>
+              </li>
+              <li class="d-flex align-items-center mb-2">
+                <span class="fas fa-check-circle text-success me-2"></span>
+                <span class="fs-9">Track costs and billing</span>
+              </li>
+              <li class="d-flex align-items-center mb-2">
+                <span class="fas fa-check-circle text-success me-2"></span>
+                <span class="fs-9">Automated resource management</span>
+              </li>
+              <li class="d-flex align-items-center mb-2">
+                <span class="fas fa-check-circle text-success me-2"></span>
+                <span class="fs-9">Security and compliance monitoring</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="alert alert-info" role="alert">
+            <div class="d-flex align-items-center">
+              <span class="fas fa-info-circle me-2"></span>
+              <div>
+                <strong>Secure Connection</strong><br>
+                <small>We use industry-standard security protocols to protect your AWS credentials.</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-grid gap-2">
+            <button class="btn btn-primary" onclick="openAWSCredentialsPanel()">
+              <span class="fas fa-plug me-2"></span>Connect to AWS
+            </button>
+            <button class="btn btn-outline-secondary" data-bs-dismiss="offcanvas">
+              <span class="fas fa-times me-2"></span>Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- AWS Credentials Setup Panel -->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="awsCredentialsPanel" aria-labelledby="awsCredentialsPanelLabel">
+        <div class="offcanvas-header border-bottom">
+          <h5 class="offcanvas-title" id="awsCredentialsPanelLabel">
+            <span class="fas fa-key text-primary me-2"></span>AWS Credentials Setup
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="mb-4">
+            <div class="alert alert-warning" role="alert">
+              <div class="d-flex align-items-start">
+                <span class="fas fa-exclamation-triangle me-2 mt-1"></span>
+                <div>
+                  <strong>Recommended Setup Method</strong><br>
+                  <small>Use CloudFormation Template for secure and automated credential setup.</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="mb-3">Choose Integration Method:</h6>
+            
+            <!-- CloudFormation Template Option (Recommended) -->
+            <div class="card border-primary mb-3">
+              <div class="card-body">
+                <div class="d-flex align-items-start">
+                  <input class="form-check-input me-3 mt-1" type="radio" name="integrationMethod" id="cloudFormationMethod" value="cloudformation" checked>
+                  <div class="flex-grow-1">
+                    <label class="form-check-label fw-semibold" for="cloudFormationMethod">
+                      Use CloudFormation Template
+                      <span class="badge badge-phoenix badge-phoenix-success ms-2">Recommended</span>
+                    </label>
+                    <p class="text-body-tertiary fs-9 mb-2">Automate the creation of an IAM role in your AWS account with specific access permissions using a CloudFormation template.</p>
+                    <ul class="list-unstyled fs-9 text-body-tertiary">
+                      <li><span class="fas fa-check text-success me-1"></span> Automated setup process</li>
+                      <li><span class="fas fa-check text-success me-1"></span> Secure role-based access</li>
+                      <li><span class="fas fa-check text-success me-1"></span> Minimal permissions required</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Manual IAM Role Option -->
+            <div class="card mb-3">
+              <div class="card-body">
+                <div class="d-flex align-items-start">
+                  <input class="form-check-input me-3 mt-1" type="radio" name="integrationMethod" id="manualMethod" value="manual">
+                  <div class="flex-grow-1">
+                    <label class="form-check-label fw-semibold" for="manualMethod">
+                      Create IAM role manually
+                    </label>
+                    <p class="text-body-tertiary fs-9 mb-2">Configure the role manually with the appropriate policies and permissions to ensure that Sprinto can access your cloud resources.</p>
+                    <ul class="list-unstyled fs-9 text-body-tertiary">
+                      <li><span class="fas fa-cog text-primary me-1"></span> Manual configuration required</li>
+                      <li><span class="fas fa-cog text-primary me-1"></span> Full control over permissions</li>
+                      <li><span class="fas fa-cog text-primary me-1"></span> Advanced setup process</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AWS Credentials Form -->
+          <div class="mb-4">
+            <h6 class="mb-3">AWS Account Credentials:</h6>
+            <form id="awsCredentialsForm">
+              <div class="mb-3">
+                <label for="awsEmail" class="form-label">AWS Account Email</label>
+                <input type="email" class="form-control" id="awsEmail" placeholder="Enter your AWS account email" required>
+              </div>
+              <div class="mb-3">
+                <label for="awsPassword" class="form-label">AWS Account Password</label>
+                <input type="password" class="form-control" id="awsPassword" placeholder="Enter your AWS account password" required>
+              </div>
+              <div class="alert alert-info" role="alert">
+                <div class="d-flex align-items-start">
+                  <span class="fas fa-info-circle me-2 mt-1"></span>
+                  <div class="fs-9">
+                    <strong>MFA Required:</strong> Our RPA bot will pause for MFA verification. Please be ready to complete the MFA process when prompted.
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="mb-3">Collection Progress:</h6>
+            <div id="collectionProgress" class="d-none">
+              <div class="progress mb-2" style="height: 8px;">
+                <div id="progressBar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+              </div>
+              <div id="progressStatus" class="fs-9 text-body-tertiary">Initializing...</div>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <h6 class="mb-3">What will be collected:</h6>
+            <div class="bg-body-secondary rounded-3 p-3">
+              <div class="row g-2 fs-9">
+                <div class="col-12">
+                  <span class="fas fa-tachometer-alt text-primary me-1"></span> EC2 Console Dashboard screenshot
+                </div>
+                <div class="col-12">
+                  <span class="fas fa-server text-primary me-1"></span> EC2 Instances table screenshot
+                </div>
+                <div class="col-12">
+                  <span class="fas fa-camera text-primary me-1"></span> Full page and viewport screenshots
+                </div>
+                <div class="col-12">
+                  <span class="fas fa-clock text-primary me-1"></span> Real-time evidence collection
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-grid gap-2">
+            <button id="testConnectionBtn" class="btn btn-outline-info btn-sm mb-2" onclick="manualTestConnection()">
+              <span class="fas fa-wifi me-2"></span>Test Backend Connection
+            </button>
+            <button id="startCollectionBtn" class="btn btn-primary" onclick="startAWSCollection()">
+              <span class="fas fa-play me-2"></span>Start AWS Collection
+            </button>
+            <button class="btn btn-outline-secondary" onclick="goBackToAWSPanel()">
+              <span class="fas fa-arrow-left me-2"></span>Back
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- AWS Evidence Display Panel -->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="awsEvidencePanel" aria-labelledby="awsEvidencePanelLabel" style="width: 60%;">
+        <div class="offcanvas-header border-bottom">
+          <h5 class="offcanvas-title" id="awsEvidencePanelLabel">
+            <span class="fas fa-camera text-success me-2"></span>AWS Evidence Collection
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div id="evidenceContent">
+            <!-- Collection Status -->
+            <div id="collectionStatusCard" class="card mb-4">
+              <div class="card-body">
+                <div class="d-flex align-items-center">
+                  <div id="statusIcon" class="me-3">
+                    <span class="fas fa-spinner fa-spin text-primary fs-4"></span>
+                  </div>
+                  <div>
+                    <h6 id="statusTitle" class="mb-1">Collection in Progress</h6>
+                    <p id="statusDescription" class="text-body-tertiary mb-0 fs-9">Connecting to AWS and gathering evidence...</p>
+                  </div>
+                </div>
+                <div class="progress mt-3" style="height: 6px;">
+                  <div id="evidenceProgressBar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Evidence Gallery -->
+            <div id="evidenceGallery" class="d-none">
+              <h6 class="mb-3">Collected Evidence</h6>
+              
+              <!-- EC2 Evidence Section -->
+              <div class="card mb-3">
+                <div class="card-header">
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                      <span class="fas fa-server text-primary me-2"></span>
+                      <span class="fw-semibold">EC2 Evidence Collection</span>
+                    </div>
+                    <span id="ec2OverallStatus" class="badge badge-phoenix badge-phoenix-secondary ms-auto">Pending</span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <!-- EC2 Dashboard -->
+                  <div class="border rounded mb-3 p-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <div class="d-flex align-items-center">
+                        <span class="fas fa-tachometer-alt text-info me-2"></span>
+                        <span class="fw-semibold">EC2 Dashboard</span>
+                        <span id="ec2DashboardCount" class="badge bg-light text-dark ms-2 d-none">0</span>
+                      </div>
+                      <span id="ec2DashboardStatus" class="badge badge-phoenix badge-phoenix-secondary">Pending</span>
+                    </div>
+                    <div id="ec2DashboardEvidence">
+                      <div class="text-center py-3">
+                        <span class="fas fa-clock text-body-tertiary"></span>
+                        <p class="text-body-tertiary mt-2 mb-0 small">Waiting for collection...</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- EC2 Instances -->
+                  <div class="border rounded mb-3 p-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <div class="d-flex align-items-center">
+                        <span class="fas fa-server text-warning me-2"></span>
+                        <span class="fw-semibold">EC2 Instances</span>
+                        <span id="ec2InstancesCount" class="badge bg-light text-dark ms-2 d-none">0</span>
+                      </div>
+                      <span id="ec2InstancesStatus" class="badge badge-phoenix badge-phoenix-secondary">Pending</span>
+                    </div>
+                    <div id="ec2InstancesEvidence">
+                      <div class="text-center py-3">
+                        <span class="fas fa-clock text-body-tertiary"></span>
+                        <p class="text-body-tertiary mt-2 mb-0 small">Waiting for collection...</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- EC2 Summary -->
+                  <div id="ec2Summary" class="d-none">
+                    <div class="alert alert-info d-flex align-items-center">
+                      <span class="fas fa-info-circle me-2"></span>
+                      <div>
+                        <strong>EC2 Collection Summary:</strong>
+                        <span id="ec2SummaryText">Processing...</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Actions -->
+            <div class="d-grid gap-2 mt-4">
+              <button id="downloadEvidenceBtn" class="btn btn-outline-primary d-none" onclick="downloadEvidence()">
+                <span class="fas fa-download me-2"></span>Download All Evidence
+              </button>
+              <button id="restartCollectionBtn" class="btn btn-outline-secondary d-none" onclick="restartCollection()">
+                <span class="fas fa-redo me-2"></span>Restart Collection
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+
+
+    <!-- Ask Algo Floating Button -->
+    <a class="card setting-toggle" href="#settings-offcanvas" data-bs-toggle="offcanvas">
+        <div class="card-body d-flex align-items-center px-2 py-1">
+            <div class="position-relative rounded-start" style="height:34px;width:28px">
+                <div class="settings-popover">
+                    <span class="ripple">
+                        <span class="fa-spin position-absolute all-0 d-flex flex-center">
+                            <span class="icon-spin position-absolute all-0 d-flex flex-center">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.7369 12.3941L19.1989 12.1065C18.4459 11.7041 18.0843 10.8487 18.0843 9.99495C18.0843 9.14118 18.4459 8.28582 19.1989 7.88336L19.7369 7.59581C19.9474 7.47484 20.0316 7.23291 19.9474 7.03131C19.4842 5.57973 18.6843 4.28943 17.6738 3.20075C17.5053 3.03946 17.2527 2.99914 17.0422 3.12011L16.393 3.46714C15.6883 3.84379 14.8377 3.74529 14.1476 3.3427C14.0988 3.31422 14.0496 3.28621 14.0002 3.25868C13.2568 2.84453 12.7055 2.10629 12.7055 1.25525V0.70081C12.7055 0.499202 12.5371 0.297594 12.2845 0.257272C10.7266 -0.105622 9.16879 -0.0653007 7.69516 0.257272C7.44254 0.297594 7.31623 0.499202 7.31623 0.70081V1.23474C7.31623 2.09575 6.74999 2.8362 5.99824 3.25599C5.95774 3.27861 5.91747 3.30159 5.87744 3.32493C5.15643 3.74527 4.26453 3.85902 3.53534 3.45302L2.93743 3.12011C2.72691 2.99914 2.47429 3.03946 2.30587 3.20075C1.29538 4.28943 0.495411 5.57973 0.0322686 7.03131C-0.051939 7.23291 0.0322686 7.47484 0.242788 7.59581L0.784376 7.8853C1.54166 8.29007 1.92694 9.13627 1.92694 9.99495C1.92694 10.8536 1.54166 11.6998 0.784375 12.1046L0.242788 12.3941C0.0322686 12.515 -0.051939 12.757 0.0322686 12.9586C0.495411 14.4102 1.29538 15.7005 2.30587 16.7891C2.47429 16.9504 2.72691 16.9907 2.93743 16.8698L3.58669 16.5227C4.29133 16.1461 5.14131 16.2457 5.8331 16.6455C5.88713 16.6767 5.94159 16.7074 5.99648 16.7375C6.75162 17.1511 7.31623 17.8941 7.31623 18.7552V19.2891C7.31623 19.4425 7.41373 19.5959 7.55309 19.696C7.64066 19.7589 7.74815 19.7843 7.85406 19.8046C9.35884 20.0925 10.8609 20.0456 12.2845 19.7729C12.5371 19.6923 12.7055 19.4907 12.7055 19.2891V18.7346C12.7055 17.8836 13.2568 17.1454 14.0002 16.7312C14.0496 16.7037 14.0988 16.6757 14.1476 16.6472C14.8377 16.2446 15.6883 16.1461 16.393 16.5227L17.0422 16.8698C17.2527 16.9907 17.5053 16.9504 17.6738 16.7891C18.7264 15.7005 19.4842 14.4102 19.9895 12.9586C20.0316 12.757 19.9474 12.515 19.7369 12.3941ZM10.0109 13.2005C8.1162 13.2005 6.64257 11.7893 6.64257 9.97478C6.64257 8.20063 8.1162 6.74905 10.0109 6.74905C11.8634 6.74905 13.3792 8.20063 13.3792 9.97478C13.3792 11.7893 11.8634 13.2005 10.0109 13.2005Z" fill="#2A7BE4"></path>
+                                </svg>
+                            </span>
+                        </span>
+                    </span>
+                </div>
+            </div>
+            <small class="text-uppercase text-body-tertiary fw-bold py-2 pe-2 ps-1 rounded-end">Ask Algo</small>
+        </div>
+    </a>
+
+
+    <!-- Offcanvas AI Chat -->
+    <!-- ChatGPT-style Chat Interface -->
+    <div class="offcanvas offcanvas-end settings-panel border-0 bg-body" id="settings-offcanvas" tabindex="-1" aria-labelledby="settings-offcanvas">
+        <div class="chatgpt-container h-100 d-flex flex-column bg-body">
+            <!-- Header -->
+            <div class="chatgpt-header px-4 py-3 border-bottom border-translucent flex-shrink-0 bg-body">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="/Logo/icon.png" alt="AlgoOrange Vision AI" width="24" height="24" class="rounded" />
+                        <span class="text-body fw-semibold fs-7">Algo RPA Assistant</span>
+                        <span class="fa-solid fa-circle text-success" style="font-size: 8px;"></span>
+                    </div>
+                    <div class="btn-reveal-trigger">
+                        <button class="btn btn-link p-0 dropdown-toggle dropdown-caret-none transition-none d-flex text-body" type="button" id="support-chat-dropdown" data-bs-toggle="dropdown" data-boundary="window" aria-haspopup="true" aria-expanded="false" data-bs-reference="parent">
+                            <span class="fas fa-ellipsis-h"></span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end py-2 bg-body-emphasis border border-translucent" aria-labelledby="support-chat-dropdown">
+                            <a class="dropdown-item text-body" href="#">Request a callback</a>
+                            <a class="dropdown-item text-body" href="#">Search in chat</a>
+                            <a class="dropdown-item text-body" href="#">Show history</a>
+                            <a class="dropdown-item text-body" href="#">Report to Admin</a>
+                            <a class="dropdown-item btn-support-chat text-body" href="#" data-bs-dismiss="offcanvas">Close Support</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Chat Messages Container -->
+            <div class="chatgpt-messages flex-grow-1 overflow-auto py-4 bg-body">
+                <div id="chat-content-body" class="mx-auto px-4" style="max-width: 768px;">
+                    <!-- Chat messages will be dynamically added here -->
+                </div>
+                
+                <div id="typing-indicator" class="d-none mx-auto px-4" style="max-width: 768px;">
+                    <div class="d-flex gap-3 align-items-center mb-4">
+                        <div class="avatar rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; background: #f8f9fa; border: 1px solid #dee2e6;">
+                            <img src="/Logo/icon.png" alt="AI" style="width: 20px; height: 20px; object-fit: contain;" />
+                        </div>
+                        <div class="text-body-tertiary d-flex align-items-center gap-2" style="font-size: 14px;">
+                            <i class="fa fa-spinner fa-spin"></i>
+                            <span>Intelligence Incoming...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Input Area -->
+            <div class="chatgpt-input px-4 pb-2 pt-3 flex-shrink-0 bg-body">
+                <div class="mx-auto position-relative" style="max-width: 768px;">
+                    <div class="input-container bg-body-emphasis rounded-3 d-flex align-items-center position-relative" style="padding: 6px 32px 6px 10px; min-height: 36px;">
+                        <button class="btn p-0 border-0 text-body-tertiary me-2" style="font-size: 16px; padding: 4px;">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <input id="offcanvas-chat-textarea" type="text" placeholder="Ask anything" class="form-control border-0 bg-transparent text-body flex-grow-1 px-0" style="font-size: 14px; line-height: 1.3; padding: 4px 0; box-shadow: none !important; outline: none !important;" />
+                        <input class="d-none" type="file" accept="image/*" id="supportChatPhotos" />
+                        <input class="d-none" type="file" id="supportChatAttachment" />
+                        <button class="btn p-0 border-0 text-body-tertiary me-2" style="font-size: 16px; padding: 4px;">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                        <button id="chatsend-btn" class="btn p-0 border-0 bg-white text-dark rounded-circle position-absolute d-flex align-items-center justify-content-center" style="right: 6px; width: 24px; height: 24px;">
+                            <i class="fas fa-arrow-up" style="font-size: 12px;"></i>
+                        </button>
+                    </div>
+                    <div class="text-center mt-2 text-body-tertiary" style="font-size: 12px;">
+                        AlgoAI can make mistakes. Check important info. 
+                        <a href="#" class="text-body-tertiary text-decoration-underline">See Cookie Preferences</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===============================================-->
+    <!--    JavaScripts-->
+    <!-- ===============================================-->
+    <script src="../vendors/popper/popper.min.js"></script>
+    <script src="../vendors/bootstrap/bootstrap.min.js"></script>
+    <script src="../vendors/anchorjs/anchor.min.js"></script>
+    <script src="../vendors/is/is.min.js"></script>
+    <script src="../vendors/fontawesome/all.min.js"></script>
+    <script src="../vendors/lodash/lodash.min.js"></script>
+    <script src="../vendors/list.js/list.min.js"></script>
+    <script src="../vendors/feather-icons/feather.min.js"></script>
+    <script src="../vendors/dayjs/dayjs.min.js"></script>
+    <script src="../vendors/echarts/echarts.min.js"></script>
+    <script src="../assets/js/phoenix.js"></script>
+    <script src="../assets/js/dashboards/crm-dashboard.js"></script>
+
+    <!-- AI Chat JavaScript -->
+    <script>
+        let aiChatContext = null;
+        
+        // Phoenix Theme Toggle
+        function toggleTheme() {
+            const html = document.documentElement;
+            const currentTheme = html.getAttribute('data-bs-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            const themeIcon = document.getElementById('themeIcon');
+            
+            html.setAttribute('data-bs-theme', newTheme);
+            document.body.setAttribute('data-bs-theme', newTheme);
+            
+            if (newTheme === 'dark') {
+                themeIcon.className = 'fas fa-moon';
+            } else {
+                themeIcon.className = 'fas fa-sun';
+            }
+            
+            // Store theme preference
+            localStorage.setItem('phoenixTheme', newTheme);
+        }
+        
+        // Initialize theme from localStorage
+        function initializeTheme() {
+            const savedTheme = localStorage.getItem('phoenixTheme') || 'dark';
+            const html = document.documentElement;
+            const themeIcon = document.getElementById('themeIcon');
+            
+            html.setAttribute('data-bs-theme', savedTheme);
+            document.body.setAttribute('data-bs-theme', savedTheme);
+            
+            if (themeIcon) {
+                themeIcon.className = savedTheme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+        }
+
+        // Simple markdown parser for chat messages
+        function parseMarkdown(text) {
+            return text
+                // Bold text **text** or __text__
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/__(.*?)__/g, '<strong>$1</strong>')
+                // Italic text *text* or _text_
+                .replace(/\*(.*?)\*/g, '<em>$1</em>')
+                .replace(/_(.*?)_/g, '<em>$1</em>')
+                // Code blocks ```code```
+                .replace(/```([\s\S]*?)```/g, '<pre style="background: #1a1a1a; padding: 12px; border-radius: 6px; overflow-x: auto; margin: 8px 0;"><code>$1</code></pre>')
+                // Inline code `code` 
+                .replace(/`([^`]+)`/g, '<code style="background: #1a1a1a; padding: 2px 6px; border-radius: 4px; font-family: monospace;">$1</code>')
+                // Line breaks
+                .replace(/\n/g, '<br>');
+        }
+
+        // Enhanced AlgoCommon object with evidence display functionality
+        const AlgoCommon = {
+            createMessageContainer: function(message, isUser, includeImage = false, imagePath = null) {
+                const chatBody = document.getElementById('chat-content-body');
+                
+                // Parse markdown for message content
+                const parsedMessage = parseMarkdown(message);
+                
+                // Create message group container
+                const messageGroup = document.createElement('div');
+                messageGroup.className = `message-group ${isUser ? 'user-message' : 'bot-message'} mb-4`;
+                
+                if (isUser) {
+                    // User message (right-aligned)
+                    messageGroup.innerHTML = `
+                        <div class="message-content d-flex gap-3 align-items-start justify-content-end">
+                            <div class="message-text bg-body-emphasis text-body rounded-4 px-3 py-2" style="max-width: 70%; word-wrap: break-word; line-height: 1.6; font-size: 14px;">
+                                ${parsedMessage}
+                                ${includeImage && imagePath ? `
+                                    <div class="mt-3">
+                                        <img src="${imagePath}" alt="Evidence Frame" class="img-fluid rounded-2" style="cursor: pointer;" onclick="this.style.transform = this.style.transform ? '' : 'scale(1.2)'; this.style.zIndex = this.style.zIndex ? '' : '1000'; this.style.position = this.style.position ? '' : 'relative';" onerror="console.error('Image failed to load:', this.src); this.style.display='none';">
+                                    </div>
+                                ` : ''}
+                            </div>
+                            <div class="avatar rounded-circle bg-body-secondary d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px;">
+                                <span class="text-body fw-semibold" style="font-size: 14px;">U</span>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    // Bot message (left-aligned)
+                    messageGroup.innerHTML = `
+                        <div class="message-content d-flex gap-3 align-items-start">
+                            <div class="avatar rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; background: #f8f9fa; border: 1px solid #dee2e6;">
+                                <img src="/Logo/icon.png" alt="AI" style="width: 20px; height: 20px; object-fit: contain;" />
+                            </div>
+                            <div class="message-text flex-grow-1 text-body" style="line-height: 1.6; font-size: 14px;">
+                                ${parsedMessage}
+                                ${includeImage && imagePath ? `
+                                    <div class="mt-3">
+                                        <img src="${imagePath}" alt="Evidence Frame" class="img-fluid rounded-2 border border-translucent" style="cursor: pointer;" onclick="this.style.transform = this.style.transform ? '' : 'scale(1.2)'; this.style.zIndex = this.style.zIndex ? '' : '1000'; this.style.position = this.style.position ? '' : 'relative';" onerror="console.error('Image failed to load:', this.src); this.style.display='none';">
+                                        <small class="d-block mt-2 text-body-tertiary" style="font-size: 12px;">Click to enlarge</small>
+                                    </div>
+                                ` : ''}
+                            </div>
+                        </div>
+                        <div class="message-actions d-flex gap-2 ms-5 mt-2">
+                            <button class="btn btn-sm btn-outline-secondary border-0 text-body-tertiary copy-btn" onclick="navigator.clipboard.writeText('${message.replace(/'/g, "\\'")}')">
+                                <i class="far fa-copy"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary border-0 text-body-tertiary">
+                                <i class="far fa-thumbs-up"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary border-0 text-body-tertiary">
+                                <i class="far fa-thumbs-down"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary border-0 text-body-tertiary">
+                                <i class="fas fa-share"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary border-0 text-body-tertiary">
+                                <i class="fas fa-redo"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary border-0 text-body-tertiary">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+                    `;
+                }
+                
+                chatBody.appendChild(messageGroup);
+                
+                // Scroll to bottom smoothly
+                const chatContainer = chatBody.parentElement;
+                chatContainer.scrollTo({
+                    top: chatContainer.scrollHeight,
+                    behavior: 'smooth'
+                });
+                
+                return messageGroup;
+            },
+
+            getEvidenceForCamera: function(cameraNumber) {
+                // Evidence mapping based on actual folder structure
+                const evidenceMap = {
+                    1: ['/evidence/camara 1/Screenshot 2025-10-13 165235.png', '/evidence/camara 1/Screenshot 2025-10-13 165310.png'],
+                    2: ['/evidence/camara 2/Screenshot 2025-10-13 165433.png', '/evidence/camara 2/Screenshot 2025-10-13 165440.png', 
+                        '/evidence/camara 2/Screenshot 2025-10-13 165445.png', '/evidence/camara 2/Screenshot 2025-10-13 165448.png', 
+                        '/evidence/camara 2/Screenshot 2025-10-13 165453.png'],
+                    3: ['/evidence/camara 3/Screenshot 2025-10-13 165640.png', '/evidence/camara 3/Screenshot 2025-10-13 165644.png',
+                        '/evidence/camara 3/Screenshot 2025-10-13 165649.png'],
+                    4: ['/evidence/camara 4/Screenshot 2025-10-13 165829.png'],
+                };
+                
+                return evidenceMap[cameraNumber] || [];
+            },
+
+            extractCameraNumber: function(message) {
+                // Extract camera number from message
+                const cameraMatch = message.match(/camera\s*(\d+)/i);
+                if (cameraMatch) {
+                    return parseInt(cameraMatch[1]);
+                }
+                
+                // Check for number patterns
+                const numberMatch = message.match(/(\d+)/);
+                if (numberMatch) {
+                    const num = parseInt(numberMatch[1]);
+                    if (num >= 1 && num <= 8) {
+                        return num;
+                    }
+                }
+                
+                return null;
+            },
+
+            displayEvidence: function(cameraNumber, violationType = 'no helmet') {
+                console.log(`🔍 Displaying evidence for Camera ${cameraNumber}, type: ${violationType}`);
+                const evidenceFiles = this.getEvidenceForCamera(cameraNumber);
+                console.log(`📁 Evidence files found:`, evidenceFiles);
+                
+                if (evidenceFiles.length === 0) {
+                    console.log(`❌ No evidence files for Camera ${cameraNumber}`);
+                    return `No evidence found for Camera ${cameraNumber}. This camera may not have recorded any helmet violations.`;
+                }
+                
+                // Display first evidence file with message
+                const evidenceFile = evidenceFiles[0];
+                const message = `Evidence found for Camera ${cameraNumber}: ${violationType} violation detected. Here's the captured frame:`;
+                console.log(`🖼️ Showing evidence file: ${evidenceFile}`);
+                
+                // Create message with image
+                setTimeout(() => {
+                    console.log(`📤 Creating message container with image`);
+                    this.createMessageContainer(message, false, true, evidenceFile);
+                    
+                    // If multiple evidence files, show additional ones
+                    if (evidenceFiles.length > 1) {
+                        setTimeout(() => {
+                            console.log(`📤 Creating additional evidence message`);
+                            this.createMessageContainer(`Additional evidence from Camera ${cameraNumber}:`, false, true, evidenceFiles[1]);
+                        }, 1000);
+                    }
+                }, 500);
+                
+                return `Retrieving evidence for Camera ${cameraNumber}...`;
+            },
+            
+            sendChatMessage: async function(payload) {
+                // Simulate typing delay
+                await new Promise(resolve => setTimeout(resolve, 800));
+                
+                // Get response from hardcoded system
+                const response = this.getHardcodedResponse(payload.message);
+                
+                // Check if this is an evidence request that needs special handling
+                const lowerMessage = payload.message.toLowerCase().trim();
+                if (lowerMessage.includes('evidence') || 
+                    lowerMessage.includes('not wearing helmet') || 
+                    lowerMessage.includes('no helmet') || 
+                    lowerMessage.includes('without helmet') ||
+                    (lowerMessage.includes('violation') && (lowerMessage.includes('camera') || /\d+/.test(lowerMessage))) ||
+                    lowerMessage.includes('show frame') || 
+                    lowerMessage.includes('show image')) {
+                    
+                    const cameraNumber = this.extractCameraNumber(payload.message);
+                    if (cameraNumber) {
+                        // For evidence requests, the displayEvidence function handles the image display
+                        // Return the initial response, images will be shown via setTimeout in displayEvidence
+                        return response;
+                    }
+                }
+                
+                return response;
+            },
+            
+            getHardcodedResponse: function(message) {
+                const lowerMessage = message.toLowerCase().trim();
+                console.log(`💬 Processing message: "${message}" -> "${lowerMessage}"`);
+                
+                // Greetings
+                if (lowerMessage === 'hi') {
+                    return 'Hi! This is Algo Vision AI. What can I help you with?';
+                } else if (lowerMessage === 'hello') {
+                    return 'Hello! This is Algo Vision AI. What can I help you with?';
+                } else if (lowerMessage === 'hey') {
+                    return 'Hey there! This is Algo Vision AI. What can I help you with?';
+                }
+
+                // Evidence and Violation Questions
+                else if (lowerMessage.includes('evidence') || 
+                         lowerMessage.includes('show me') || 
+                         lowerMessage.includes('not ware helmet') ||
+                         lowerMessage.includes('not wear helmet') ||
+                         lowerMessage.includes('not wearing helmet') || 
+                         lowerMessage.includes('no helmet') || 
+                         lowerMessage.includes('without helmet') ||
+                         lowerMessage.includes('violation') ||
+                         lowerMessage.includes('show frame') ||
+                         lowerMessage.includes('show image')) {
+                    
+                    console.log(`🎯 Evidence request detected! aiChatContext:`, aiChatContext);
+                    const cameraNumber = this.extractCameraNumber(lowerMessage);
+                    console.log(`🔢 Extracted camera number: ${cameraNumber}`);
+                    
+                    if (cameraNumber) {
+                        console.log(`📹 Using extracted camera number: ${cameraNumber}`);
+                        return this.displayEvidence(cameraNumber, 'helmet violation');
+                    } else if (aiChatContext && aiChatContext.selectedCamera) {
+                        console.log(`📹 Using context camera: ${aiChatContext.selectedCamera}`);
+                        return this.displayEvidence(aiChatContext.selectedCamera, 'helmet violation');
+                    } else {
+                        console.log(`❌ No camera context found`);
+                        return 'Please specify which camera you want evidence from. You can type "evidence camera 2" or click directly on any camera video first.';
+                    }
+                }
+                
+                // Helmet Detection Questions
+                else if (lowerMessage.includes('how many helmet')) {
+                    return 'Our system has detected 892 helmets out of 1,247 total frames processed.';
+                } else if (lowerMessage.includes('helmet detection')) {
+                    return 'Helmet detection is an AI-powered system that automatically identifies whether workers are wearing safety helmets. Our system analyzes each frame to ensure workplace safety compliance.';
+                } else if (lowerMessage.includes('accuracy')) {
+                    return 'Our current helmet detection accuracy is 94.2%. The system has successfully detected 892 helmets out of 1,247 total frames processed.';
+                }
+                
+                // Safety and Violations
+                else if (lowerMessage.includes('safety') || lowerMessage.includes('violation')) {
+                    return 'There are currently 2 safety violations detected in the system. These violations occur when workers are identified without proper helmet protection in zones D and G.';
+                }
+                
+                // Default response for unrecognized input
+                else {
+                    return "I'm Algo Vision AI, your helmet detection assistant. I can help you with helmet detection analysis, safety violations, system statistics, and evidence viewing. Try asking about 'helmet detection', 'accuracy', 'evidence', or click on a camera first.";
+                }
+            }
+        };
+
+        // Camera click handler function
+        function openCameraChat(cameraNumber) {
+            console.log(`🎥 Opening chat for Camera ${cameraNumber}`);
+            
+            // Set camera context
+            aiChatContext = {
+                selectedCamera: cameraNumber,
+                chatBoxId: `camera_${cameraNumber}_chat`,
+                chatTabId: 'camera_surveillance',
+                entityId: `camera_${cameraNumber}`,
+                entityType: 'camera_feed',
+                controlId: `camera_${cameraNumber}_controls`
+            };
+            
+            // Open the chat
+            openAIChat({
+                selectedCamera: cameraNumber,
+                contextMessage: `You've selected Camera ${cameraNumber}. I can help you analyze this camera's feed, show evidence of safety violations, check helmet compliance, or provide detailed reports. What would you like to know about Camera ${cameraNumber}?`
+            });
+        }
+
+        // Mock API functions (keeping for compatibility)
+        async function sendChatMessage(payload) {
+            return AlgoCommon.sendChatMessage(payload);
+        }
+
+        async function getFollowupSuggestions() {
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    resolve(`
+<strong>Quick Actions:</strong><br>
+• Show safety violations<br>
+• Camera status report<br>
+• Worker compliance summary<br>
+• Generate incident report<br>
+• Check helmet detection stats
+                    `);
+                }, 800);
+            });
+        }
+
+        function openAIChat(options) {
+            console.log('🚀 Opening AI Chat with options:', options);
+            
+            const offcanvasElement = document.getElementById('settings-offcanvas');
+            if (!offcanvasElement) {
+                console.error('❌ Chat offcanvas element not found!');
+                return;
+            }
+            
+            console.log('✅ Found offcanvas element');
+            
+            // Check if Bootstrap is available
+            if (typeof bootstrap === 'undefined') {
+                console.error('❌ Bootstrap is not loaded!');
+                return;
+            }
+            
+            try {
+                // Initialize or get existing offcanvas instance
+                let offcanvas = bootstrap.Offcanvas.getInstance(offcanvasElement);
+                if (!offcanvas) {
+                    console.log('🔧 Creating new offcanvas instance');
+                    offcanvas = new bootstrap.Offcanvas(offcanvasElement);
+                }
+                
+                // Show the offcanvas
+                console.log('📱 Showing offcanvas');
+                offcanvas.show();
+            } catch (error) {
+                console.error('❌ Error initializing offcanvas:', error);
+                return;
+            }
+            
+            // Update context
+            aiChatContext = options || {};
+            
+            // Clear previous messages
+            const chatBox = document.getElementById('chat-content-body');
+            if (chatBox) {
+                chatBox.innerHTML = '';
+                
+                // Add context message if provided
+                if (options && options.contextMessage) {
+                    setTimeout(() => {
+                        AlgoCommon.createMessageContainer(options.contextMessage, false);
+                    }, 300);
+                }
+            }
+        }
+
+        async function offcanvasSendMessage() {
+            const inputField = document.getElementById("offcanvas-chat-textarea");
+            const message = inputField.value.trim();
+            
+            if (message === "") return;
+
+            // User message bubble
+            AlgoCommon.createMessageContainer(message, true);
+            inputField.value = "";
+
+            // Show typing indicator
+            const typingIndicator = document.getElementById("typing-indicator");
+            if (typingIndicator) {
+                typingIndicator.classList.remove("d-none");
+            }
+
+            // Prepare payload
+            const payload = {
+                message: message,
+                user_id: "construction_user",
+                chat_box_id: aiChatContext?.chatBoxId || "construction_surveillance_chat",
+                chatTab_id: aiChatContext?.chatTabId || "surveillance",
+                entity_id: aiChatContext?.entityId || "",
+                entity_type: aiChatContext?.entityType || "surveillance_dashboard",
+                control_id: aiChatContext?.controlId || ""
+            };
+
+            try {
+                // Send message to AI using AlgoCommon
+                const data = await AlgoCommon.sendChatMessage(payload);
+                
+                if (typingIndicator) {
+                    typingIndicator.classList.add("d-none");
+                }
+
+                // Bot response bubble
+                AlgoCommon.createMessageContainer(data, false);
+
+            } catch (error) {
+                if (typingIndicator) {
+                    typingIndicator.classList.add("d-none");
+                }
+                AlgoCommon.createMessageContainer('Failed to get response from AI. Please try again.', false);
+            }
+        }
+
+        // Cloud Services Panel Functions
+        function openAWSPanel() {
+            console.log('Opening AWS connection panel');
+            const awsPanel = document.getElementById('awsConnectionPanel');
+            if (awsPanel) {
+                const offcanvas = new bootstrap.Offcanvas(awsPanel);
+                offcanvas.show();
+            }
+        }
+
+        async function openAWSCredentialsPanel() {
+            console.log('Opening AWS credentials panel');
+            
+            // Test backend connection first
+            await testBackendConnection();
+            
+            // Close the first panel
+            const awsPanel = document.getElementById('awsConnectionPanel');
+            if (awsPanel) {
+                const firstOffcanvas = bootstrap.Offcanvas.getInstance(awsPanel);
+                if (firstOffcanvas) {
+                    firstOffcanvas.hide();
+                }
+            }
+            
+            // Open the credentials panel
+            setTimeout(() => {
+                const credentialsPanel = document.getElementById('awsCredentialsPanel');
+                if (credentialsPanel) {
+                    const offcanvas = new bootstrap.Offcanvas(credentialsPanel);
+                    offcanvas.show();
+                    
+                    // Update backend status UI after panel is shown
+                    setTimeout(() => {
+                        updateBackendStatusUI();
+                    }, 100);
+                }
+            }, 300);
+        }
+
+        function goBackToAWSPanel() {
+            console.log('Going back to AWS connection panel');
+            // Close the credentials panel
+            const credentialsPanel = document.getElementById('awsCredentialsPanel');
+            if (credentialsPanel) {
+                const credentialsOffcanvas = bootstrap.Offcanvas.getInstance(credentialsPanel);
+                if (credentialsOffcanvas) {
+                    credentialsOffcanvas.hide();
+                }
+            }
+            
+            // Open the first panel
+            setTimeout(() => {
+                const awsPanel = document.getElementById('awsConnectionPanel');
+                if (awsPanel) {
+                    const offcanvas = new bootstrap.Offcanvas(awsPanel);
+                    offcanvas.show();
+                }
+            }, 300);
+        }
+
+        // Configuration
+        const API_CONFIG = {
+            baseUrl: 'http://localhost:8000',
+            endpoints: {
+                startCollection: '/api/awsrpa/start-collection',
+                getStatus: '/api/awsrpa/status',
+                getScreenshots: '/api/awsrpa/screenshots',
+                health: '/api/health'
+            }
+        };
+
+        // AWS RPA Integration Functions
+        let currentJobId = null;
+        let collectionInterval = null;
+        let backendStatus = 'unknown';
+        let evidenceCache = {
+            ec2: { dashboard: [], instances: [], general: [] },
+            iam: { users: [], roles: [], groups: [], general: [] }
+        };
+
+        // Test backend connection
+        async function testBackendConnection() {
+            try {
+                console.log('🔍 Testing connection to:', `${API_CONFIG.baseUrl}/health`);
+                const response = await fetch(`${API_CONFIG.baseUrl}/health`, {
+                    method: 'GET',
+                    headers: {
+                        'Accept': 'application/json',
+                    },
+                    // Add timeout
+                    signal: AbortSignal.timeout(5000)
+                });
+                
+                console.log('📡 Health check response status:', response.status);
+                
+                if (response.ok) {
+                    const healthData = await response.json();
+                    backendStatus = 'connected';
+                    console.log('✅ Backend connection successful:', healthData);
+                    return true;
+                } else {
+                    backendStatus = 'error';
+                    console.log('❌ Backend responded with error status:', response.status);
+                    return false;
+                }
+            } catch (error) {
+                backendStatus = 'disconnected';
+                console.log('❌ Backend connection failed:', error.name, error.message);
+                
+                if (error.name === 'TimeoutError') {
+                    console.log('⏰ Connection timeout - backend may be slow or not running');
+                } else if (error.name === 'TypeError') {
+                    console.log('🌐 Network error - check if backend is running on http://localhost:8000');
+                }
+                
+                return false;
+            }
+        }
+
+        // Show backend status in UI
+        function updateBackendStatusUI() {
+            const statusIndicators = document.querySelectorAll('.backend-status');
+            statusIndicators.forEach(indicator => {
+                indicator.remove();
+            });
+
+            if (backendStatus === 'disconnected') {
+                const alertHtml = `
+                    <div class="alert alert-warning backend-status mb-3" role="alert">
+                        <div class="d-flex align-items-center">
+                            <span class="fas fa-exclamation-triangle me-2"></span>
+                            <div>
+                                <strong>Backend Not Connected</strong><br>
+                                <small>Please start the FastAPI backend on http://localhost:8000</small>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                const credentialsForm = document.getElementById('awsCredentialsForm');
+                if (credentialsForm) {
+                    credentialsForm.insertAdjacentHTML('beforebegin', alertHtml);
+                }
+            }
+        }
+
+        function clearPreviousEvidence() {
+            console.log('🧹 Clearing previous evidence from UI');
+            
+            // Clear evidence cache - EC2 only
+            evidenceCache = {
+                ec2: { dashboard: [], instances: [], general: [] }
+            };
+            
+            // Reset EC2 UI elements to pending state
+            const statusElements = [
+                'ec2OverallStatus', 'ec2DashboardStatus', 'ec2InstancesStatus'
+            ];
+            
+            statusElements.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.className = 'badge badge-phoenix badge-phoenix-secondary ms-auto';
+                    element.textContent = 'Pending';
+                }
+            });
+            
+            // Clear EC2 evidence containers completely
+            const evidenceElements = [
+                'ec2DashboardEvidence', 'ec2InstancesEvidence'
+            ];
+            
+            evidenceElements.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.innerHTML = `
+                        <div class="text-center py-3">
+                            <span class="fas fa-clock text-body-tertiary"></span>
+                            <p class="text-body-tertiary mt-2 mb-0 small">Waiting for collection...</p>
+                        </div>
+                    `;
+                }
+            });
+            
+            // Hide EC2 count badges and summaries
+            const countElements = [
+                'ec2DashboardCount', 'ec2InstancesCount'
+            ];
+            
+            countElements.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.classList.add('d-none');
+                    element.textContent = '0';
+                }
+            });
+            
+            // Hide EC2 summary
+            const summaryElement = document.getElementById('ec2Summary');
+            if (summaryElement) {
+                summaryElement.classList.add('d-none');
+            }
+            
+            // Hide download buttons
+            const downloadButtons = ['downloadEvidenceBtn', 'restartCollectionBtn'];
+            downloadButtons.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.classList.add('d-none');
+                }
+            });
+            
+            console.log('✅ Previous evidence cleared from UI');
+        }
+
+        async function startAWSCollection() {
+    const email = document.getElementById('awsEmail').value;
+    const password = document.getElementById('awsPassword').value;
+    
+    if (!email || !password) {
+        alert('Please enter both email and password');
+        return;
+    }
+
+    // Clear previous evidence first
+    clearPreviousEvidence();
+
+    // Test backend connection first
+    console.log('🔍 Testing backend connection...');
+    const isBackendConnected = await testBackendConnection();
+    
+    if (!isBackendConnected) {
+        alert('❌ Cannot connect to FastAPI backend.\n\nPlease ensure:\n1. FastAPI server is running on http://localhost:8000\n2. Run: python main.py in your FastAPI project folder\n3. Check console for detailed error messages');
+        return;
+    }
+
+    // Show progress
+    document.getElementById('collectionProgress').classList.remove('d-none');
+    document.getElementById('startCollectionBtn').disabled = true;
+    document.getElementById('startCollectionBtn').innerHTML = '<span class="fas fa-spinner fa-spin me-2"></span>Starting...';
+
+    try {
+        console.log('🚀 Starting AWS collection...');
+        console.log('📡 API URL:', `${API_CONFIG.baseUrl}${API_CONFIG.endpoints.startCollection}`);
+        
+        // Start collection via FastAPI backend
+        const response = await fetch(`${API_CONFIG.baseUrl}${API_CONFIG.endpoints.startCollection}`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                email: email,
+                password: password
+            })
+        });
+
+        console.log('📥 Response status:', response.status);
+        console.log('📥 Response ok:', response.ok);
+
+        if (response.ok) {
+            const result = await response.json();
+            console.log('✅ Collection started successfully:', result);
+            
+            // IMPORTANT: Store the job ID from the response
+            currentJobId = result.jobId;
+            console.log('📋 Job ID stored:', currentJobId);
+            
+            // Close credentials panel and open evidence panel
+            closeCredentialsPanel();
+            openEvidencePanel();
+            
+            // Start polling for updates immediately
+            startProgressPolling();
+        } else {
+            const errorText = await response.text();
+            console.error('❌ Server error:', response.status, errorText);
+            throw new Error(`Server responded with ${response.status}: ${errorText}`);
+        }
+    } catch (error) {
+        console.error('❌ Error starting collection:', error);
+        let errorMessage = 'Failed to start AWS collection.\n\n';
+        
+        if (error.name === 'TypeError' && error.message.includes('fetch')) {
+            errorMessage += 'Connection Error:\n• FastAPI backend not reachable\n• Make sure it\'s running on http://localhost:8000\n• Check CORS settings';
+        } else if (error.message.includes('500')) {
+            errorMessage += 'Server Error:\n• Check FastAPI server logs\n• Verify RPA scripts are in the correct location\n• Check file permissions';
+        } else if (error.message.includes('404')) {
+            errorMessage += 'API Endpoint Not Found:\n• Verify API routes are properly configured\n• Check if rpa_api.py is included in main.py';
+        } else {
+            errorMessage += `Unexpected Error:\n${error.message}`;
+        }
+        
+        alert(errorMessage);
+        resetCollectionUI();
+    }
+}
+
+        function closeCredentialsPanel() {
+            const credentialsPanel = document.getElementById('awsCredentialsPanel');
+            const offcanvas = bootstrap.Offcanvas.getInstance(credentialsPanel);
+            if (offcanvas) {
+                offcanvas.hide();
+            }
+        }
+
+        function openEvidencePanel() {
+            const evidencePanel = document.getElementById('awsEvidencePanel');
+            const offcanvas = new bootstrap.Offcanvas(evidencePanel);
+            offcanvas.show();
+            
+            // Show evidence gallery
+            document.getElementById('evidenceGallery').classList.remove('d-none');
+        }
+
+        function startProgressPolling() {
+            if (collectionInterval) {
+                clearInterval(collectionInterval);
+            }
+
+            collectionInterval = setInterval(async () => {
+                if (currentJobId) {
+                    await checkCollectionStatus();
+                }
+            }, 2000); // Poll every 2 seconds
+        }
+
+        async function checkCollectionStatus() {
+    if (!currentJobId) {
+        console.error('❌ No job ID available for status check');
+        return;
+    }
+    
+    try {
+        console.log('🔍 Checking status for job:', currentJobId);
+        const response = await fetch(`${API_CONFIG.baseUrl}${API_CONFIG.endpoints.getStatus}/${currentJobId}`);
+        
+        if (response.ok) {
+            const status = await response.json();
+            console.log('📊 Status received:', status);
+            updateProgressUI(status);
+            
+            if (status.isComplete) {
+                console.log('✅ Collection completed, stopping polling');
+                clearInterval(collectionInterval);
+                await loadScreenshots();
+            } else if (status.error) {
+                console.log('❌ Collection failed, stopping polling');
+                clearInterval(collectionInterval);
+            }
+        } else {
+            console.error('❌ Status check failed:', response.status);
+        }
+    } catch (error) {
+        console.error('❌ Error checking status:', error);
+    }
+}
+        function updateProgressUI(status) {
+            console.log('🎨 Updating UI with status:', status);
+            
+            // Update main progress bar
+            const progressBar = document.getElementById('evidenceProgressBar');
+            const statusTitle = document.getElementById('statusTitle');
+            const statusDescription = document.getElementById('statusDescription');
+            const statusIcon = document.getElementById('statusIcon');
+
+            if (progressBar) {
+                progressBar.style.width = status.progress + '%';
+                progressBar.setAttribute('aria-valuenow', status.progress);
+            }
+            
+            if (statusTitle) {
+                statusTitle.textContent = status.status;
+            }
+            
+            if (statusDescription) {
+                statusDescription.textContent = status.message;
+            }
+
+            // Update EC2 evidence sections based on status
+            const isRunning = status.isRunning;
+            const isComplete = status.isComplete;
+            const hasError = status.error;
+            
+            if (isRunning) {
+                // Update both dashboard and instances as collecting
+                updateEC2EvidenceStatus('ec2DashboardStatus', 'ec2DashboardEvidence', 'ec2DashboardCount', {
+                    isCollecting: true,
+                    isComplete: false,
+                    hasError: false,
+                    message: "Collecting EC2 dashboard..."
+                });
+                
+                updateEC2EvidenceStatus('ec2InstancesStatus', 'ec2InstancesEvidence', 'ec2InstancesCount', {
+                    isCollecting: true,
+                    isComplete: false,
+                    hasError: false,
+                    message: "Collecting EC2 instances..."
+                });
+            } else if (isComplete) {
+                // Mark as complete - screenshots will be loaded separately
+                updateEC2EvidenceStatus('ec2DashboardStatus', 'ec2DashboardEvidence', 'ec2DashboardCount', {
+                    isCollecting: false,
+                    isComplete: true,
+                    hasError: false,
+                    message: "EC2 dashboard collected"
+                });
+                
+                updateEC2EvidenceStatus('ec2InstancesStatus', 'ec2InstancesEvidence', 'ec2InstancesCount', {
+                    isCollecting: false,
+                    isComplete: true,
+                    hasError: false,
+                    message: "EC2 instances collected"
+                });
+            } else if (hasError) {
+                // Mark as error
+                updateEC2EvidenceStatus('ec2DashboardStatus', 'ec2DashboardEvidence', 'ec2DashboardCount', {
+                    isCollecting: false,
+                    isComplete: false,
+                    hasError: true,
+                    errorMessage: status.message || 'Collection failed'
+                });
+                
+                updateEC2EvidenceStatus('ec2InstancesStatus', 'ec2InstancesEvidence', 'ec2InstancesCount', {
+                    isCollecting: false,
+                    isComplete: false,
+                    hasError: true,
+                    errorMessage: status.message || 'Collection failed'
+                });
+            }
+            
+            // Update overall EC2 status
+            updateEC2OverallStatus(status);
+
+            // Update status icon
+            if (statusIcon) {
+                if (isComplete) {
+                    statusIcon.innerHTML = '<span class="fas fa-check-circle text-success fs-4"></span>';
+                    document.getElementById('downloadEvidenceBtn')?.classList.remove('d-none');
+                    document.getElementById('restartCollectionBtn')?.classList.remove('d-none');
+                    
+                    // Update main status
+                    if (statusTitle) statusTitle.textContent = 'Collection Complete';
+                    if (statusDescription) statusDescription.textContent = 'All EC2 evidence has been collected successfully.';
+                } else if (hasError) {
+                    statusIcon.innerHTML = '<span class="fas fa-exclamation-triangle text-danger fs-4"></span>';
+                    if (statusTitle) statusTitle.textContent = 'Collection Failed';
+                    if (statusDescription) statusDescription.textContent = status.message || 'An error occurred during collection.';
+                    document.getElementById('restartCollectionBtn')?.classList.remove('d-none');
+                } else if (status.progress > 0) {
+                    statusIcon.innerHTML = '<span class="fas fa-spinner fa-spin text-primary fs-4"></span>';
+                }
+            }
+        }
+
+        function updateEvidenceStatus(statusElementId, evidenceElementId, statusData) {
+            const statusElement = document.getElementById(statusElementId);
+            const evidenceElement = document.getElementById(evidenceElementId);
+
+            if (statusData.isCollecting) {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-warning ms-auto';
+                statusElement.textContent = 'Collecting...';
+                evidenceElement.innerHTML = `
+                    <div class="text-center py-4">
+                        <span class="fas fa-spinner fa-spin text-primary"></span>
+                        <p class="text-body-tertiary mt-2 mb-0">${statusData.message}</p>
+                    </div>
+                `;
+            } else if (statusData.isComplete && statusData.screenshotPath) {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-success ms-auto';
+                statusElement.textContent = 'Complete';
+                const fullImageUrl = `${API_CONFIG.baseUrl}${statusData.screenshotPath}`;
+                evidenceElement.innerHTML = `
+                    <div class="evidence-screenshot">
+                        <img src="${fullImageUrl}" class="img-fluid rounded border" 
+                             alt="AWS Evidence" onclick="openImageModal('${fullImageUrl}')" 
+                             style="cursor: pointer; max-height: 300px; width: 100%; object-fit: contain;">
+                        <div class="mt-2 d-flex justify-content-between align-items-center">
+                            <small class="text-body-tertiary">Captured: ${new Date(statusData.timestamp).toLocaleString()}</small>
+                            <button class="btn btn-sm btn-outline-primary" onclick="downloadImage('${fullImageUrl}')">
+                                <span class="fas fa-download"></span>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            } else if (statusData.hasError) {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-danger ms-auto';
+                statusElement.textContent = 'Error';
+                evidenceElement.innerHTML = `
+                    <div class="text-center py-4">
+                        <span class="fas fa-exclamation-triangle text-danger"></span>
+                        <p class="text-body-tertiary mt-2 mb-0">${statusData.errorMessage}</p>
+                    </div>
+                `;
+            }
+        }
+
+        function updateEC2EvidenceStatus(statusElementId, evidenceElementId, countElementId, statusData) {
+            const statusElement = document.getElementById(statusElementId);
+            const evidenceElement = document.getElementById(evidenceElementId);
+            const countElement = document.getElementById(countElementId);
+
+            if (statusData.isCollecting) {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-warning';
+                statusElement.textContent = 'Collecting...';
+                evidenceElement.innerHTML = `
+                    <div class="text-center py-3">
+                        <span class="fas fa-spinner fa-spin text-primary"></span>
+                        <p class="text-body-tertiary mt-2 mb-0 small">${statusData.message || 'Collecting evidence...'}</p>
+                    </div>
+                `;
+            } else if (statusData.isComplete && statusData.screenshots && statusData.screenshots.length > 0) {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-success';
+                statusElement.textContent = 'Complete';
+                
+                // Update count badge
+                if (countElement) {
+                    countElement.textContent = statusData.count || statusData.screenshots.length;
+                    countElement.classList.remove('d-none');
+                }
+                
+                // Display screenshots in a grid
+                let screenshotsHtml = '<div class="row g-2">';
+                statusData.screenshots.slice(0, 4).forEach((screenshot, index) => {
+                    const fullImageUrl = `${API_CONFIG.baseUrl}${screenshot}`;
+                    screenshotsHtml += `
+                        <div class="col-6">
+                            <div class="evidence-screenshot">
+                                <img src="${fullImageUrl}" class="img-fluid rounded border" 
+                                     alt="EC2 Evidence ${index + 1}" onclick="openImageModal('${fullImageUrl}')" 
+                                     style="cursor: pointer; height: 120px; width: 100%; object-fit: cover;">
+                            </div>
+                        </div>
+                    `;
+                });
+                
+                if (statusData.screenshots.length > 4) {
+                    screenshotsHtml += `
+                        <div class="col-12 text-center mt-2">
+                            <small class="text-body-tertiary">+${statusData.screenshots.length - 4} more screenshots</small>
+                        </div>
+                    `;
+                }
+                
+                screenshotsHtml += '</div>';
+                
+                screenshotsHtml += `
+                    <div class="mt-2 d-flex justify-content-between align-items-center">
+                        <small class="text-body-tertiary">Captured: ${new Date().toLocaleString()}</small>
+                        <button class="btn btn-sm btn-outline-primary" onclick="downloadEC2Evidence('${statusElementId}')">
+                            <span class="fas fa-download me-1"></span>Download All
+                        </button>
+                    </div>
+                `;
+                
+                evidenceElement.innerHTML = screenshotsHtml;
+            } else if (statusData.hasError) {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-danger';
+                statusElement.textContent = 'Error';
+                evidenceElement.innerHTML = `
+                    <div class="text-center py-3">
+                        <span class="fas fa-exclamation-triangle text-danger"></span>
+                        <p class="text-body-tertiary mt-2 mb-0 small">${statusData.errorMessage || 'An error occurred'}</p>
+                    </div>
+                `;
+            } else {
+                statusElement.className = 'badge badge-phoenix badge-phoenix-secondary';
+                statusElement.textContent = 'Pending';
+                evidenceElement.innerHTML = `
+                    <div class="text-center py-3">
+                        <span class="fas fa-clock text-body-tertiary"></span>
+                        <p class="text-body-tertiary mt-2 mb-0 small">Waiting for collection...</p>
+                    </div>
+                `;
+            }
+        }
+
+        function updateEC2OverallStatus(status) {
+            const overallStatusElement = document.getElementById('ec2OverallStatus');
+            const summaryElement = document.getElementById('ec2Summary');
+            const summaryTextElement = document.getElementById('ec2SummaryText');
+            
+            if (!overallStatusElement) return;
+            
+            if (status.error) {
+                overallStatusElement.className = 'badge badge-phoenix badge-phoenix-danger ms-auto';
+                overallStatusElement.textContent = 'Error';
+            } else if (status.isRunning) {
+                overallStatusElement.className = 'badge badge-phoenix badge-phoenix-warning ms-auto';
+                overallStatusElement.textContent = 'Collecting...';
+            } else if (status.isComplete) {
+                overallStatusElement.className = 'badge badge-phoenix badge-phoenix-success ms-auto';
+                overallStatusElement.textContent = 'Complete';
+            } else {
+                overallStatusElement.className = 'badge badge-phoenix badge-phoenix-secondary ms-auto';
+                overallStatusElement.textContent = 'Pending';
+            }
+            
+            // Update summary when complete
+            if (status.isComplete && summaryElement && summaryTextElement) {
+                summaryTextElement.textContent = 'EC2 evidence collection completed';
+                summaryElement.classList.remove('d-none');
+            }
+        }
+
+        async function loadScreenshots() {
+            try {
+                console.log('📋 Loading screenshots for job:', currentJobId);
+                const response = await fetch(`${API_CONFIG.baseUrl}${API_CONFIG.endpoints.getScreenshots}/${currentJobId}`);
+                if (response.ok) {
+                    const data = await response.json();
+                    console.log('📷 Screenshots received:', data);
+                    displayEC2Screenshots(data.screenshots || []);
+                } else {
+                    console.error('❌ Failed to load screenshots:', response.status);
+                }
+            } catch (error) {
+                console.error('❌ Error loading screenshots:', error);
+            }
+        }
+
+        function displayEC2Screenshots(screenshots) {
+            console.log('🖼️ Displaying EC2 screenshots:', screenshots);
+            
+            if (screenshots && screenshots.length > 0) {
+                // Update dashboard evidence
+                updateEC2EvidenceStatus('ec2DashboardStatus', 'ec2DashboardEvidence', 'ec2DashboardCount', {
+                    isComplete: true,
+                    isCollecting: false,
+                    hasError: false,
+                    screenshots: screenshots,
+                    count: screenshots.length
+                });
+                
+                // Update instances evidence (same screenshots for now)
+                updateEC2EvidenceStatus('ec2InstancesStatus', 'ec2InstancesEvidence', 'ec2InstancesCount', {
+                    isComplete: true,
+                    isCollecting: false,
+                    hasError: false,
+                    screenshots: screenshots,
+                    count: screenshots.length
+                });
+                
+                // Update overall status
+                const overallStatusElement = document.getElementById('ec2OverallStatus');
+                if (overallStatusElement) {
+                    overallStatusElement.className = 'badge badge-phoenix badge-phoenix-success ms-auto';
+                    overallStatusElement.textContent = 'Complete';
+                }
+                
+                // Show summary
+                const summaryElement = document.getElementById('ec2Summary');
+                const summaryTextElement = document.getElementById('ec2SummaryText');
+                if (summaryElement && summaryTextElement) {
+                    summaryTextElement.textContent = `${screenshots.length} EC2 screenshots collected`;
+                    summaryElement.classList.remove('d-none');
+                }
+            }
+        }
+
+        function downloadEC2Evidence(evidenceType) {
+            // This function would handle downloading specific EC2 evidence
+            alert(`Downloading ${evidenceType} evidence...`);
+            // Implementation would depend on your backend download endpoint
+        }
+
+        async function openEvidenceGallery() {
+            try {
+                // Fetch latest screenshots from backend
+                if (!currentJobId) {
+                    alert('No collection job found. Please run a collection first.');
+                    return;
+                }
+                
+                const response = await fetch(`${API_CONFIG.baseUrl}${API_CONFIG.endpoints.getScreenshots}/${currentJobId}`);
+                if (response.ok) {
+                    const data = await response.json();
+                    const screenshots = data.screenshots || [];
+                    showEC2GalleryModal(screenshots);
+                    
+                    // Update gallery badge
+                    const galleryBadge = document.getElementById('galleryBadge');
+                    if (galleryBadge && screenshots.length > 0) {
+                        galleryBadge.textContent = screenshots.length;
+                        galleryBadge.classList.remove('d-none');
+                    }
+                } else {
+                    alert('No evidence found. Please run a collection first.');
+                }
+            } catch (error) {
+                console.error('Error loading evidence gallery:', error);
+                alert('Error loading evidence gallery. Please try again.');
+            }
+        }
+
+        function showEC2GalleryModal(screenshots) {
+            // Create modal HTML for EC2-only evidence
+            const modalHtml = `
+                <div class="modal fade" id="evidenceGalleryModal" tabindex="-1" aria-labelledby="evidenceGalleryModalLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-xl">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="evidenceGalleryModalLabel">
+                                    <span class="fas fa-images me-2"></span>EC2 Evidence Gallery
+                                </h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row">
+                                    <!-- EC2 Evidence -->
+                                    <div class="col-12 mb-4">
+                                        <h6 class="border-bottom pb-2 mb-3">
+                                            <span class="fas fa-server text-primary me-2"></span>EC2 Evidence
+                                            <span class="badge bg-primary ms-2">${screenshots.length}</span>
+                                        </h6>
+                                        <div class="row g-2" id="ec2GalleryGrid">
+                                            ${generateGalleryGrid(screenshots, 'EC2')}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <div class="d-flex justify-content-between w-100">
+                                    <div class="text-muted">
+                                        <small>Total Evidence: ${screenshots.length} screenshots</small>
+                                    </div>
+                                    <div>
+                                        <button type="button" class="btn btn-outline-primary me-2" onclick="downloadAllEvidence()">
+                                            <span class="fas fa-download me-1"></span>Download All
+                                        </button>
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            // Remove existing modal if any
+            const existingModal = document.getElementById('evidenceGalleryModal');
+            if (existingModal) {
+                existingModal.remove();
+            }
+            
+            // Add modal to page
+            document.body.insertAdjacentHTML('beforeend', modalHtml);
+            
+            // Show modal
+            const modal = new bootstrap.Modal(document.getElementById('evidenceGalleryModal'));
+            modal.show();
+        }
+
+        function generateGalleryGrid(screenshots, type) {
+            if (!screenshots || screenshots.length === 0) {
+                return `
+                    <div class="col-12 text-center py-4">
+                        <span class="fas fa-image text-muted"></span>
+                        <p class="text-muted mt-2 mb-0">No ${type} evidence collected yet</p>
+                    </div>
+                `;
+            }
+            
+            return screenshots.map((screenshot, index) => {
+                const fullImageUrl = `${API_CONFIG.baseUrl}${screenshot}`;
+                return `
+                    <div class="col-md-3 col-sm-4 col-6">
+                        <div class="card">
+                            <img src="${fullImageUrl}" class="card-img-top" 
+                                 alt="${type} Evidence ${index + 1}" 
+                                 onclick="openImageModal('${fullImageUrl}')"
+                                 style="cursor: pointer; height: 150px; object-fit: cover;">
+                            <div class="card-body p-2">
+                                <small class="text-muted">${type} ${index + 1}</small>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function downloadAllEvidence() {
+            alert('Downloading all evidence... This feature will be implemented based on your backend download endpoint.');
+        }
+
+        function openImageModal(imageSrc) {
+            // Create modal for full-size image viewing
+            const modal = document.createElement('div');
+            modal.className = 'modal fade';
+            modal.innerHTML = `
+                <div class="modal-dialog modal-xl">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">AWS Evidence Screenshot</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body text-center">
+                            <img src="${imageSrc}" class="img-fluid" alt="AWS Evidence">
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            const bsModal = new bootstrap.Modal(modal);
+            bsModal.show();
+            
+            modal.addEventListener('hidden.bs.modal', () => {
+                document.body.removeChild(modal);
+            });
+        }
+
+        function downloadImage(imagePath) {
+            const link = document.createElement('a');
+            link.href = imagePath;
+            link.download = imagePath.split('/').pop();
+            link.click();
+        }
+
+        async function downloadEvidence() {
+            if (currentJobId) {
+                window.open(`${API_CONFIG.baseUrl}${API_CONFIG.endpoints.downloadEvidence}/${currentJobId}`, '_blank');
+            }
+        }
+
+        function restartCollection() {
+            // Reset UI and restart
+            currentJobId = null;
+            resetCollectionUI();
+            goBackToAWSPanel();
+        }
+
+        function resetCollectionUI() {
+            document.getElementById('collectionProgress').classList.add('d-none');
+            document.getElementById('startCollectionBtn').disabled = false;
+            document.getElementById('startCollectionBtn').innerHTML = '<span class="fas fa-play me-2"></span>Start AWS Collection';
+            document.getElementById('progressBar').style.width = '0%';
+            document.getElementById('progressStatus').textContent = 'Initializing...';
+        }
+
+        // Manual test connection function
+        async function manualTestConnection() {
+            const testBtn = document.getElementById('testConnectionBtn');
+            const originalText = testBtn.innerHTML;
+            
+            testBtn.disabled = true;
+            testBtn.innerHTML = '<span class="fas fa-spinner fa-spin me-2"></span>Testing...';
+            
+            console.log('🔍 Manual backend connection test started...');
+            const isConnected = await testBackendConnection();
+            
+            if (isConnected) {
+                testBtn.className = 'btn btn-success btn-sm mb-2';
+                testBtn.innerHTML = '<span class="fas fa-check me-2"></span>Connected!';
+                alert('✅ Backend Connection Successful!\n\nFastAPI server is running and reachable.\nYou can now start AWS collection.');
+            } else {
+                testBtn.className = 'btn btn-danger btn-sm mb-2';
+                testBtn.innerHTML = '<span class="fas fa-times me-2"></span>Failed';
+                alert('❌ Backend Connection Failed!\n\nPlease check:\n1. FastAPI server is running\n2. Run: python main.py\n3. Server should be on http://localhost:8000\n4. Check console for detailed logs');
+            }
+            
+            // Reset button after 3 seconds
+            setTimeout(() => {
+                testBtn.disabled = false;
+                testBtn.className = 'btn btn-outline-info btn-sm mb-2';
+                testBtn.innerHTML = originalText;
+            }, 3000);
+        }
+
+        // Make functions globally available
+        window.openAWSPanel = openAWSPanel;
+        window.openAWSCredentialsPanel = openAWSCredentialsPanel;
+        window.goBackToAWSPanel = goBackToAWSPanel;
+        window.startAWSCollection = startAWSCollection;
+        window.downloadEvidence = downloadEvidence;
+        window.restartCollection = restartCollection;
+        window.openImageModal = openImageModal;
+        window.downloadImage = downloadImage;
+        window.downloadEC2Evidence = downloadEC2Evidence;
+        window.openEvidenceGallery = openEvidenceGallery;
+        window.downloadAllEvidence = downloadAllEvidence;
+        window.manualTestConnection = manualTestConnection;
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Chat send button click handler
+            const sendBtn = document.getElementById("chatsend-btn");
+            if (sendBtn) {
+                sendBtn.addEventListener("click", offcanvasSendMessage);
+            }
+            
+            // Enter key handler for chat input
+            const chatInput = document.getElementById("offcanvas-chat-textarea");
+            if (chatInput) {
+                chatInput.addEventListener("keypress", function(e) {
+                    if (e.key === "Enter") {
+                        offcanvasSendMessage();
+                    }
+                });
+            }
+            
+        });
+    </script>
+
+    <!-- Dynamic Camera Timestamps Script -->
+
+  </body>
+
+</html>

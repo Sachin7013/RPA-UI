@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/RPA-template/RPA-template.89l6wfvit9.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\RPA-template.89l6wfvit9.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"89l6wfvit9"},{"Name":"integrity","Value":"sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="},{"Name":"label","Value":"_content/RPA-template/RPA-template.bundle.scp.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1130"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\u0022"},{"Name":"Last-Modified","Value":"Fri, 24 Oct 2025 05:14:25 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/RPA-template/RPA-template.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\RPA-template.89l6wfvit9.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1130"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\u0022"},{"Name":"Last-Modified","Value":"Fri, 24 Oct 2025 05:14:25 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

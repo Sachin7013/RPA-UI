@@ -1,0 +1,220 @@
+{
+  "Version": 1,
+  "Hash": "jpUtDoFcRf4475LfNJ6iLw9DWoJIV8TLJEXtBXTFNd4=",
+  "Source": "RPA-template",
+  "BasePath": "_content/RPA-template",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [
+    {
+      "Identity": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\bundle\\RPA-template.styles.css",
+      "SourceId": "RPA-template",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/RPA-template",
+      "RelativePath": "RPA-template#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "89l6wfvit9",
+      "Integrity": "5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\bundle\\RPA-template.styles.css"
+    },
+    {
+      "Identity": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RPA-template.bundle.scp.css",
+      "SourceId": "RPA-template",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/RPA-template",
+      "RelativePath": "RPA-template#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "89l6wfvit9",
+      "Integrity": "5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RPA-template.bundle.scp.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "RPA-template.89l6wfvit9.bundle.scp.css",
+      "AssetFile": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RPA-template.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 24 Oct 2025 05:14:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "89l6wfvit9"
+        },
+        {
+          "Name": "label",
+          "Value": "RPA-template.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="
+        }
+      ]
+    },
+    {
+      "Route": "RPA-template.89l6wfvit9.styles.css",
+      "AssetFile": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\bundle\\RPA-template.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 24 Oct 2025 05:14:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "89l6wfvit9"
+        },
+        {
+          "Name": "label",
+          "Value": "RPA-template.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="
+        }
+      ]
+    },
+    {
+      "Route": "RPA-template.bundle.scp.css",
+      "AssetFile": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RPA-template.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 24 Oct 2025 05:14:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="
+        }
+      ]
+    },
+    {
+      "Route": "RPA-template.styles.css",
+      "AssetFile": "C:\\AlgoOrange Task\\Portfolio templates\\RPA-template\\RPA-template\\obj\\Debug\\net8.0\\scopedcss\\bundle\\RPA-template.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 24 Oct 2025 05:14:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="
+        }
+      ]
+    }
+  ]
+}

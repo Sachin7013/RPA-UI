@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "RPA-template.89l6wfvit9.styles.css",
+      "AssetFile": "RPA-template.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 24 Oct 2025 05:14:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "89l6wfvit9"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="
+        },
+        {
+          "Name": "label",
+          "Value": "RPA-template.styles.css"
+        }
+      ]
+    },
+    {
+      "Route": "RPA-template.styles.css",
+      "AssetFile": "RPA-template.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 24 Oct 2025 05:14:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5CITJATOh72QMtEsDipTj0ZTvAZ5kaYmC9abOo58uWo="
+        }
+      ]
+    }
+  ]
+}
